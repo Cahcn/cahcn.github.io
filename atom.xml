@@ -10,7 +10,23 @@
   <rights>All rights reserved 2026, Cahcn</rights>
   <subtitle>广播收听、资讯，以及其它感兴趣的东西</subtitle>
   <title>Cahcn的自留地</title>
-  <updated>2026-10-02T07:03:15.199Z</updated>
+  <updated>2026-12-22T14:46:24.281Z</updated>
+  <entry>
+    <author>
+      <name>Cahcn</name>
+    </author>
+    <content>
+      <![CDATA[<p>2026年12月22日，CGTN Radio（中央广播电视总台英语资讯广播，原CRI英语广播）将于<a href="https://mp.weixin.qq.com/s/1nIOHIUpEdwYRnW7JhNcmw">2026年12月23日至2027年2月28日增加DRM数字广播发射</a>，服务区域为大洋洲。</p><span id="more"></span><p>频率及时间如下（北京时间）：<br>0000-0200　9540kHz<br>0000-0200　13690kHz<br>1000-1200　17870kHz<br>1000-1200　17750kHz<br>1000-1200　17590kHz<br>1900-2100　17540kHz<br>1900-2100　9490kHz<br>1900-2100　17830kHz</p><table><thead><tr><th>Start UTC</th><th>Stop UTC</th><th>Frequency</th><th>Transmitter</th><th>Beam</th><th>Power (kW)</th></tr></thead><tbody><tr><td>0200</td><td>0400</td><td>17590</td><td>Dongfang</td><td>94</td><td>150</td></tr><tr><td>0200</td><td>0400</td><td>17750</td><td>Qiqihar</td><td>147</td><td>150</td></tr><tr><td>0200</td><td>0400</td><td>17870</td><td>Kashi</td><td>93</td><td>150</td></tr><tr><td>1100</td><td>1300</td><td>9490</td><td>Qiqihar</td><td>147</td><td>150</td></tr><tr><td>1100</td><td>1300</td><td>17540</td><td>Kashi</td><td>93</td><td>150</td></tr><tr><td>1100</td><td>1300</td><td>17830</td><td>Dongfang</td><td>94</td><td>150</td></tr><tr><td>1600</td><td>1800</td><td>9540</td><td>Kashi</td><td>93</td><td>150</td></tr><tr><td>1600</td><td>1800</td><td>13690</td><td>Dongfang</td><td>94</td><td>150</td></tr></tbody></table>]]>
+    </content>
+    <id>https://cahcn.github.io/posts/2026-12-22-cgtn-radio-drm.html</id>
+    <link href="https://cahcn.github.io/posts/2026-12-22-cgtn-radio-drm.html"/>
+    <published>2026-12-22T12:20:07.000Z</published>
+    <summary>
+      <![CDATA[<p>2026年12月22日，CGTN Radio（中央广播电视总台英语资讯广播，原CRI英语广播）将于<a href="https://mp.weixin.qq.com/s/1nIOHIUpEdwYRnW7JhNcmw">2026年12月23日至2027年2月28日增加DRM数字广播发射</a>，服务区域为大洋洲。</p>]]>
+    </summary>
+    <title>CGTN Radio增加DRM数字广播发射</title>
+    <updated>2026-12-22T14:46:24.281Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Cahcn</name>
@@ -333,22 +349,5 @@
     </summary>
     <title>加拿大CHU短波授时台将停止信号发射</title>
     <updated>2026-05-27T14:37:58.857Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Cahcn</name>
-    </author>
-    <category term="radio" scheme="https://cahcn.github.io/categories/radio/"/>
-    <content>
-      <![CDATA[<p>BBC计划于当地时间2026年6月27日凌晨1点，正式关闭其运营的长波广播服务（目前转播BBC Radio 4节目）。</p><span id="more"></span><p>该服务已在198kHz频率上运行超过90年，通过伍斯特郡德罗伊特威奇的发射台、斯特灵附近的韦斯特格伦发射台，以及莫雷湾的伯格斯黑德发射台等三座发射台发射信号。</p><hr><p>BBC表示，听众的收听习惯已发生根本性转变，如今绝大多数听众通过FM、DAB数字广播及BBC Sounds等在线平台收听，继续运营一个老旧的高能耗发射网络，在经济考量上已不再合理。</p><p>此外，发射设备的关键核心部件早已停产，后续维护存在困难，也是BBC宣布关停长波广播服务的原因之一。</p><p><a href="https://www.express.co.uk/showbiz/tv-radio/2194279/bbc-announces-radio-4-closure">https://www.express.co.uk/showbiz/tv-radio/2194279/bbc-announces-radio-4-closure</a></p>]]>
-    </content>
-    <id>https://cahcn.github.io/posts/2026-05-25-198khz-bbc-radio-4.html</id>
-    <link href="https://cahcn.github.io/posts/2026-05-25-198khz-bbc-radio-4.html"/>
-    <published>2026-05-25T12:24:36.000Z</published>
-    <summary>
-      <![CDATA[<p>BBC计划于当地时间2026年6月27日凌晨1点，正式关闭其运营的长波广播服务（目前转播BBC Radio 4节目）。</p>]]>
-    </summary>
-    <title>BBC计划关停长波广播服务</title>
-    <updated>2026-05-25T14:16:05.420Z</updated>
   </entry>
 </feed>
