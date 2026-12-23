@@ -10,11 +10,29 @@
   <rights>All rights reserved 2026, Cahcn</rights>
   <subtitle>广播收听、资讯，以及其它感兴趣的东西</subtitle>
   <title>Cahcn的自留地</title>
-  <updated>2026-12-22T14:53:05.236Z</updated>
+  <updated>2026-12-23T04:18:21.310Z</updated>
   <entry>
     <author>
       <name>Cahcn</name>
     </author>
+    <category term="radio" scheme="https://cahcn.github.io/categories/radio/"/>
+    <content>
+      <![CDATA[<p>2026年12月23日上午，CRI三个DRM数字广播频率（17590、17870、17750kHz）开机发射，播出内容为CGTN Radio（中央广播电视总台英语资讯广播）。</p><span id="more"></span><p>试验信号使用xHE-AAC编码，同时传输两路数据，第一路为音频，第二路为数据，“DRM-Data”数据一路无法解码。</p><p>17870kHz与17750kHz参数有所不同：</p><ul><li>17870kHz音频码率8kbps，台标“CNR-1”。</li><li>17750kHz音频码率6kbps，台标“Audio”。</li></ul><p><img src="https://cahcn.github.io/img/img/drm/17870khz-cgtn-radio-drm-20261223.png" alt="接收17870kHz信号"><br><img src="https://cahcn.github.io/img/img/drm/17750khz-cgtn-radio-drm-20261223.png" alt="接收17750kHz信号"></p><p>17590kHz仅短暂发射一段时间，信号便消失，没有来得及记录其参数。</p><hr><p>此次接收的建议，仅供参考：<br>修改台名，显示“CRI”，方便初次和偶然接收到信号的爱好者确认。<br>数据一路可以试验传输文字、图片或新闻志等信息，丰富试验内容。</p>]]>
+    </content>
+    <id>https://cahcn.github.io/posts/2026-12-23-drm.html</id>
+    <link href="https://cahcn.github.io/posts/2026-12-23-drm.html"/>
+    <published>2026-12-23T04:09:46.000Z</published>
+    <summary>
+      <![CDATA[<p>2026年12月23日上午，CRI三个DRM数字广播频率（17590、17870、17750kHz）开机发射，播出内容为CGTN Radio（中央广播电视总台英语资讯广播）。</p>]]>
+    </summary>
+    <title>17750、17870kHz CRI DRM数字广播</title>
+    <updated>2026-12-23T04:18:21.310Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Cahcn</name>
+    </author>
+    <category term="radio" scheme="https://cahcn.github.io/categories/radio/"/>
     <content>
       <![CDATA[<p>CGTN Radio（中央广播电视总台英语资讯广播，原CRI英语广播）将于<a href="https://mp.weixin.qq.com/s/1nIOHIUpEdwYRnW7JhNcmw">2026年12月23日至2027年2月28日增加DRM数字广播发射</a>，服务区域为大洋洲。</p><span id="more"></span><p>频率及时间如下（北京时间）：<br>0000-0200　9540kHz<br>0000-0200　13690kHz<br>1000-1200　17870kHz<br>1000-1200　17750kHz<br>1000-1200　17590kHz<br>1900-2100　17540kHz<br>1900-2100　9490kHz<br>1900-2100　17830kHz</p><table><thead><tr><th>Start UTC</th><th>Stop UTC</th><th>Frequency</th><th>Transmitter</th><th>Beam</th><th>Power (kW)</th></tr></thead><tbody><tr><td>0200</td><td>0400</td><td>17590</td><td>Dongfang</td><td>94</td><td>150</td></tr><tr><td>0200</td><td>0400</td><td>17750</td><td>Qiqihar</td><td>147</td><td>150</td></tr><tr><td>0200</td><td>0400</td><td>17870</td><td>Kashi</td><td>93</td><td>150</td></tr><tr><td>1100</td><td>1300</td><td>9490</td><td>Qiqihar</td><td>147</td><td>150</td></tr><tr><td>1100</td><td>1300</td><td>17540</td><td>Kashi</td><td>93</td><td>150</td></tr><tr><td>1100</td><td>1300</td><td>17830</td><td>Dongfang</td><td>94</td><td>150</td></tr><tr><td>1600</td><td>1800</td><td>9540</td><td>Kashi</td><td>93</td><td>150</td></tr><tr><td>1600</td><td>1800</td><td>13690</td><td>Dongfang</td><td>94</td><td>150</td></tr></tbody></table>]]>
     </content>
@@ -25,7 +43,7 @@
       <![CDATA[<p>CGTN Radio（中央广播电视总台英语资讯广播，原CRI英语广播）将于<a href="https://mp.weixin.qq.com/s/1nIOHIUpEdwYRnW7JhNcmw">2026年12月23日至2027年2月28日增加DRM数字广播发射</a>，服务区域为大洋洲。</p>]]>
     </summary>
     <title>CGTN Radio增加DRM数字广播发射</title>
-    <updated>2026-12-22T14:53:05.236Z</updated>
+    <updated>2026-12-23T04:11:06.236Z</updated>
   </entry>
   <entry>
     <author>
@@ -332,22 +350,5 @@
     </summary>
     <title>云南国际广播停止使用FM101.7发射</title>
     <updated>2026-05-28T07:25:12.010Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Cahcn</name>
-    </author>
-    <category term="radio" scheme="https://cahcn.github.io/categories/radio/"/>
-    <content>
-      <![CDATA[<p>加拿大国家研究委员会（NRC）发布<a href="https://nrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/nrc-shortwave-station-broadcasts-chu">公告</a>称，CHU短波授时台将于2026年6月22日停止信号发射。</p><span id="more"></span><p>NRC称，短波广播已不再是将官方时间分发给公众的必要手段，短波授时技术正被GPS、互联网授时服务器和移动网络等现代方案所取代。</p><hr><p>CHU短波授时台由加拿大国家研究委员会（NRC）运营，其历史可追溯至1929年的实验广播VE9OB，1938年改用CHU呼号，持续服务近一个世纪。</p><p>发射台位于渥太华西南方向15公里处，使用3330、14670千赫（功率3千瓦），7850千赫（功率5千瓦）三个频率发射，由发射台的铯原子钟提供精准的协调世界时（UTC）信号。</p>]]>
-    </content>
-    <id>https://cahcn.github.io/posts/2026-05-27-chu.html</id>
-    <link href="https://cahcn.github.io/posts/2026-05-27-chu.html"/>
-    <published>2026-05-27T14:18:58.000Z</published>
-    <summary>
-      <![CDATA[<p>加拿大国家研究委员会（NRC）发布<a href="https://nrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/nrc-shortwave-station-broadcasts-chu">公告</a>称，CHU短波授时台将于2026年6月22日停止信号发射。</p>]]>
-    </summary>
-    <title>加拿大CHU短波授时台将停止信号发射</title>
-    <updated>2026-05-27T14:37:58.857Z</updated>
   </entry>
 </feed>
