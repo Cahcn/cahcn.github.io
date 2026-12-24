@@ -10,7 +10,24 @@
   <rights>All rights reserved 2026, Cahcn</rights>
   <subtitle>广播收听、资讯，以及其它感兴趣的东西</subtitle>
   <title>Cahcn的自留地</title>
-  <updated>2026-12-23T04:24:28.833Z</updated>
+  <updated>2026-12-24T04:44:58.638Z</updated>
+  <entry>
+    <author>
+      <name>Cahcn</name>
+    </author>
+    <category term="radio" scheme="https://cahcn.github.io/categories/radio/"/>
+    <content>
+      <![CDATA[<p>今天继续接收CRI DRM数字广播频率（17590、17870、17750kHz）的信号。</p><span id="more"></span><p>17590kHz今天终于正常发射，播出内容为CGTN Radio（中央广播电视总台英语资讯广播），让笔者得以记录其参数。</p><p>试验信号使用xHE-AAC编码，同时传输两路数据。第一路为音频，音频码率8kbps，台标“Audio”；第二路为数据，与另两个试验频率相同，“DRM-Data”数据一路无法解码。</p><p><img src="https://cahcn.github.io/img/img/drm/17590khz-cgtn-radio-drm-20261224.png" alt="接收17590kHz信号"></p><hr><p>关于试验频率的呼号，笔者在北京时间11点整听了整点报时，播报的呼号为“CGTN Radio”，与CRI对内的英语资讯广播整点呼号一致，没有提到任何CRI的表述。</p>]]>
+    </content>
+    <id>https://cahcn.github.io/posts/2026-12-24-drm.html</id>
+    <link href="https://cahcn.github.io/posts/2026-12-24-drm.html"/>
+    <published>2026-12-23T04:41:41.000Z</published>
+    <summary>
+      <![CDATA[<p>今天继续接收CRI DRM数字广播频率（17590、17870、17750kHz）的信号。</p>]]>
+    </summary>
+    <title>17590kHz CGTN Radio DRM数字广播</title>
+    <updated>2026-12-24T04:44:58.638Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Cahcn</name>
@@ -25,8 +42,8 @@
     <summary>
       <![CDATA[<p>2026年12月23日上午，CRI三个DRM数字广播试验频率（17590、17870、17750kHz）开机发射，播出内容为CGTN Radio（中央广播电视总台英语资讯广播）。</p>]]>
     </summary>
-    <title>17750、17870kHz CRI DRM数字广播</title>
-    <updated>2026-12-23T04:24:28.833Z</updated>
+    <title>17750、17870kHz CGTN Radio DRM数字广播</title>
+    <updated>2026-12-24T04:40:49.632Z</updated>
   </entry>
   <entry>
     <author>
@@ -333,22 +350,5 @@
     </summary>
     <title>2026.6.2  FMDX记录（南亚、华北、西南、西北方向）</title>
     <updated>2026-06-02T16:12:49.328Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Cahcn</name>
-    </author>
-    <category term="radio" scheme="https://cahcn.github.io/categories/radio/"/>
-    <content>
-      <![CDATA[<p>2026年5月28日，云南广播电视台发布<a href="https://mp.weixin.qq.com/s/EEEw0NPk_CGshEbh5BjjwQ">公告</a>称，云南国际广播在昆明的调频频率FM101.7将于2026年5月30日停止发射。</p><span id="more"></span><p>根据广播爱好者近两日的监听报告，云南国际广播短波频率6035kHz正常发射。</p><hr><p>云南国际广播，前身为1986年开播的“云南广播电台云岭之声”，使用汉语、越南语播出节目，信号面向越南发射，为中国大陆三个独立发射覆盖的国际广播之一。</p>]]>
-    </content>
-    <id>https://cahcn.github.io/posts/2026-05-28-yunnan-fm101.7.html</id>
-    <link href="https://cahcn.github.io/posts/2026-05-28-yunnan-fm101.7.html"/>
-    <published>2026-05-28T06:51:25.000Z</published>
-    <summary>
-      <![CDATA[<p>2026年5月28日，云南广播电视台发布<a href="https://mp.weixin.qq.com/s/EEEw0NPk_CGshEbh5BjjwQ">公告</a>称，云南国际广播在昆明的调频频率FM101.7将于2026年5月30日停止发射。</p>]]>
-    </summary>
-    <title>云南国际广播停止使用FM101.7发射</title>
-    <updated>2026-05-28T07:25:12.010Z</updated>
   </entry>
 </feed>
